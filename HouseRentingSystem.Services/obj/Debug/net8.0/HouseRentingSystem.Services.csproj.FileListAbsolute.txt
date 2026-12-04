@@ -1,0 +1,12 @@
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\bin\Debug\net8.0\HouseRentingSystem.Services.deps.json
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\bin\Debug\net8.0\HouseRentingSystem.Services.runtimeconfig.json
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\bin\Debug\net8.0\HouseRentingSystem.Services.dll
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\bin\Debug\net8.0\HouseRentingSystem.Services.pdb
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\obj\Debug\net8.0\HouseRentingSystem.Services.csproj.AssemblyReference.cache
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\obj\Debug\net8.0\HouseRentingSystem.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\obj\Debug\net8.0\HouseRentingSystem.Services.AssemblyInfoInputs.cache
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\obj\Debug\net8.0\HouseRentingSystem.Services.AssemblyInfo.cs
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\obj\Debug\net8.0\HouseRentingSystem.Services.csproj.CoreCompileInputs.cache
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\obj\Debug\net8.0\HouseRentingSystem.Services.dll
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\obj\Debug\net8.0\HouseRentingSystem.Services.pdb
+D:\My Documents\QA\Back-End-Test-Automation\04.Exercise-Continuous-Integration-Resources\02-House-Renting-System-App\HouseRentingSystem.Services\obj\Debug\net8.0\HouseRentingSystem.Services.genruntimeconfig.cache
